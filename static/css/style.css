@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5fb;
+    text-align: center;
+}
+
+header {
+    background: #123d75;
+    color: white;
+    padding: 35px;
+}
+
+main {
+    margin: 80px auto;
+    padding: 30px;
+}
+    <body style="background-image: url('image-url.jpg'); background-repeat: no-repeat; background-size: cover;">
+
+button {
+    background: #1769aa;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0b315c;
+}
+
+footer {
+    padding: 20px;
+    color: #555;
+}
