@@ -1,48 +1,281 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>WelfareGuide AI</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
+    <title>WelfareGuide AI | Government Welfare Assistant</title>
+
+    <meta name="description"
+          content="Discover government welfare schemes with AI-powered recommendations and eligibility matching.">
+
+    <!-- CSS -->
     <link rel="stylesheet"
           href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
 
-    <header>
-        <h1>WelfareGuide AI</h1>
-        <p>Your Intelligent Government Welfare Scheme Assistant</p>
-    </header>
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
 
-    <main>
-        <h2>Welcome to WelfareGuide AI</h2>
-           <body style="background-image: url('image-url.jpg'); background-repeat: no-repeat; background-size: cover;"></body>        
+        <h2>WelfareGuide <span>AI</span></h2>
 
-        <p>
-            Discover government welfare schemes,
-            check eligibility and find benefits.
+
+<header class="navbar">
+
+    <h2>WelfareGuide <span>AI</span></h2>
+
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('features') }}">Features</a>
+        <a href="{{ url_for('schemes') }}">Schemes</a>
+        <a href="{{ url_for('eligibility') }}">Eligibility</a>
+        <a href="{{ url_for('about') }}">About</a>
+    </nav>
+
+</header
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <p class="tag">
+            INTELLIGENT WELFARE ASSISTANCE
         </p>
 
-        <button>Check Eligibility</button>
+        <h1>
+            Discover Government Schemes
+            That Matter to You
+        </h1>
 
-        <button>Explore Schemes</button>
-    </main>
+        <p class="description">
+            WelfareGuide AI helps citizens discover
+            suitable government welfare schemes,
+            understand eligibility requirements and
+            explore application procedures.
+        </p>
 
+        <div class="hero-buttons">
+
+            <button class="btn"
+                    onclick="checkEligibility()">
+                Check Eligibility
+            </button>
+
+            <button class="btn"
+                    onclick="exploreSchemes()">
+                Explore Schemes
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+
+        <h2>Our Main Features</h2>
+
+        <p>
+            Making government welfare information
+            easier to understand and access.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Scheme Discovery</h3>
+
+                <p>
+                    Discover government welfare schemes
+                    based on your requirements.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Eligibility Matching</h3>
+
+                <p>
+                    Check preliminary eligibility using
+                    user details and scheme conditions.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>AI Recommendations</h3>
+
+                <p>
+                    Get personalized welfare scheme
+                    recommendations.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>AI Chatbot</h3>
+
+                <p>
+                    Ask questions and understand
+                    government schemes using AI.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Document Guidance</h3>
+
+                <p>
+                    Understand which documents are
+                    required for applications.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Official Information</h3>
+
+                <p>
+                    Access scheme information with
+                    official government references.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCHEME CATEGORIES -->
+    <section class="features" id="schemes">
+
+        <h2>Explore Welfare Categories</h2>
+
+        <p>
+            Find assistance across different
+            areas of government welfare.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Student Scholarships</h3>
+
+                <p>
+                    Educational scholarships and
+                    financial assistance for students.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Women Welfare</h3>
+
+                <p>
+                    Government support and welfare
+                    programmes for women.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Employment & Skills</h3>
+
+                <p>
+                    Employment opportunities and
+                    skill development programmes.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <h3>Financial Assistance</h3>
+
+                <p>
+                    Financial support programmes
+                    for eligible citizens.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ELIGIBILITY SECTION -->
+    <section class="features" id="eligibility">
+
+        <h2>Check Your Eligibility</h2>
+
+        <p>
+            WelfareGuide AI will help identify
+            schemes that may match your profile.
+        </p>
+
+        <button class="btn"
+                onclick="alert('Eligibility module will be connected soon!')">
+            Start Eligibility Check
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="features" id="about">
+
+        <h2>About WelfareGuide AI</h2>
+
+        <p class="description">
+
+            WelfareGuide AI is an intelligent
+            welfare scheme recommendation system
+            developed using Artificial Intelligence
+            and Machine Learning.
+
+            It combines Hybrid Search, Retrieval-Augmented
+            Generation and Explainable Eligibility
+            Matching to make government welfare
+            information more accessible.
+
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
     <footer>
-        <p>This Project Created by [BCA 'B' Students] </p>
+
+        <h3>WelfareGuide AI</h3>
+
+        <p>
+            Intelligent Welfare Scheme
+            Recommendation System
+        </p>
+
+        <p>
+            BCA Artificial Intelligence & Machine Learning
+        </p>
+
+        <p>
+            © 2026 WelfareGuide AI.
+            Academic Project.
+        </p>
 
     </footer>
-    <p>--------------------------------------------------------------------------------------------------------
-        <br>PRJECT CREATED BY -- TEAM <br>
-       <br> DATE <br>
-        <br>[]<br>
-        <br>TITLE []<br>
 
-        ------------------------------------------------------------------------------------------------------------
-    </p>
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='js/script.js') }}">
+    </script>
+         <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
+<button onclick="exploreSchemes()"> Explore Schemes</button>
 </html>
+
